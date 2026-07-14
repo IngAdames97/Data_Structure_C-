@@ -1,0 +1,7 @@
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\GestionBiblioteca\bin\Debug\GestionBiblioteca.exe.config
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\GestionBiblioteca\bin\Debug\GestionBiblioteca.exe
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\GestionBiblioteca\bin\Debug\GestionBiblioteca.pdb
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\GestionBiblioteca\obj\Debug\GestionBiblioteca.csproj.AssemblyReference.cache
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\GestionBiblioteca\obj\Debug\GestionBiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\GestionBiblioteca\obj\Debug\GestionBiblioteca.exe
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\GestionBiblioteca\obj\Debug\GestionBiblioteca.pdb

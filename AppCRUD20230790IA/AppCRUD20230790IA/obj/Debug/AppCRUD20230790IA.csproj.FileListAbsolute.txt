@@ -1,0 +1,15 @@
+C:\Users\laboratorio\Documents\Visual Studio 2022\AppCRUD20230790IA\AppCRUD20230790IA\bin\Debug\AppCRUD20230790IA.exe.config
+C:\Users\laboratorio\Documents\Visual Studio 2022\AppCRUD20230790IA\AppCRUD20230790IA\bin\Debug\AppCRUD20230790IA.exe
+C:\Users\laboratorio\Documents\Visual Studio 2022\AppCRUD20230790IA\AppCRUD20230790IA\bin\Debug\AppCRUD20230790IA.pdb
+C:\Users\laboratorio\Documents\Visual Studio 2022\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.csproj.AssemblyReference.cache
+C:\Users\laboratorio\Documents\Visual Studio 2022\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.csproj.SuggestedBindingRedirects.cache
+C:\Users\laboratorio\Documents\Visual Studio 2022\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.csproj.CoreCompileInputs.cache
+C:\Users\laboratorio\Documents\Visual Studio 2022\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.exe
+C:\Users\laboratorio\Documents\Visual Studio 2022\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.pdb
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\AppCRUD20230790IA\AppCRUD20230790IA\bin\Debug\AppCRUD20230790IA.exe.config
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\AppCRUD20230790IA\AppCRUD20230790IA\bin\Debug\AppCRUD20230790IA.exe
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\AppCRUD20230790IA\AppCRUD20230790IA\bin\Debug\AppCRUD20230790IA.pdb
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.csproj.AssemblyReference.cache
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.csproj.CoreCompileInputs.cache
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.exe
+C:\Users\ISRAEL\Desktop\proyectos c#\estructura de datos\AppCRUD20230790IA\AppCRUD20230790IA\obj\Debug\AppCRUD20230790IA.pdb

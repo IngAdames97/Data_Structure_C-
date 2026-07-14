@@ -1,0 +1,10 @@
+101|eduard|torrez|45
+102|gael|perez|8
+103|ircania|fernandez|50
+104|ider|antonio|22
+105|luis felipe|lopez|25
+106|antoni|adames|26
+107|mariant|adames|25
+108|waldo|adames|3
+109|luismi|adames|4
+110|jerry|ñaminietor|34
